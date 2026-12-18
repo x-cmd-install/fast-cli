@@ -83,7 +83,7 @@
   "has_wiki": false,
   "has_pages": false,
   "has_discussions": false,
-  "forks_count": 126,
+  "forks_count": 127,
   "mirror_url": null,
   "archived": false,
   "disabled": false,
@@ -109,7 +109,7 @@
     "speed-test"
   ],
   "visibility": "public",
-  "forks": 126,
+  "forks": 127,
   "open_issues": 0,
   "watchers": 2897,
   "default_branch": "main",
@@ -121,6 +121,6 @@
     "pull": false
   },
   "temp_clone_token": "",
-  "network_count": 126,
+  "network_count": 127,
   "subscribers_count": 26
 }
